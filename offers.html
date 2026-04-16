@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Offers | smartphoneCoupans</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body style="background: var(--bg-color);">
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">smartphoneCoupans</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="offers.html" class="active">Recharge Offers</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="offers.html" class="btn btn-primary">View All Deals</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="section" style="background: var(--bg-white); padding: 40px 0; border-bottom: 1px solid var(--border-color);">
+        <div class="container">
+            <h1 style="font-size: 2.5rem; margin-bottom: 12px;">All Recharge Offers</h1>
+            <p style="color: var(--text-muted);">Find the best deals across all providers and maximize your savings.</p>
+        </div>
+    </header>
+
+    <!-- Offers Layout Container -->
+    <div class="offers-layout">
+        <!-- Sidebar Filters -->
+        <aside class="filters-sidebar">
+            <div class="filter-group">
+                <div class="filter-title">Providers</div>
+                <label class="filter-label"><input type="checkbox" name="provider" value="Jio" class="filter-checkbox"> Jio</label>
+                <label class="filter-label"><input type="checkbox" name="provider" value="Airtel" class="filter-checkbox"> Airtel</label>
+                <label class="filter-label"><input type="checkbox" name="provider" value="Vi" class="filter-checkbox"> Vi</label>
+                <label class="filter-label"><input type="checkbox" name="provider" value="BSNL" class="filter-checkbox"> BSNL</label>
+            </div>
+            <div class="filter-group">
+                <div class="filter-title">Offer Type</div>
+                <label class="filter-label"><input type="checkbox" name="type" value="cashback" class="filter-checkbox"> Cashback</label>
+                <label class="filter-label"><input type="checkbox" name="type" value="discount" class="filter-checkbox"> Flat Discount</label>
+                <label class="filter-label"><input type="checkbox" name="type" value="data" class="filter-checkbox"> Extra Data</label>
+            </div>
+        </aside>
+
+        <!-- Main Offers Area -->
+        <main class="offers-content">
+            <div class="grid-cards" style="grid-template-columns: 1fr;" id="offersContainer">
+                <!-- Offers will be injected here via JavaScript -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Modal implementation -->
+    <div class="modal-overlay" id="couponModal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <h2 style="text-align: center; margin-bottom: 8px;">Copy Coupon Code</h2>
+            <p style="text-align: center; color: var(--text-muted);">Paste this code at checkout to claim your offer</p>
+            <div class="code-box" id="modalCodeOutput">CODEHERE</div>
+            <button class="btn btn-primary" style="width: 100%;" onclick="copyCode()" id="copyBtn">Copy Code</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <a href="index.html" class="logo" style="color: white; margin-bottom: 20px; display: block;">smartphoneCoupans</a>
+                    <p>Your premium destination for discovery of the latest mobile recharge offers, cashback coupons, and promo codes for Jio, Airtel, Vi, and BSNL in India.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">f</a>
+                        <a href="#" class="social-icon">t</a>
+                        <a href="#" class="social-icon">i</a>
+                        <a href="#" class="social-icon">l</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="offers.html">All Coupons</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 smartphoneCoupans. All rights reserved. Premium Savings for Smart Users.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Load data first, then script -->
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>

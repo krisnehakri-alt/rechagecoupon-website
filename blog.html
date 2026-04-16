@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | smartphoneCoupans</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">smartphoneCoupans</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="offers.html">Recharge Offers</a></li>
+                <li><a href="blog.html" class="active">Blog</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="hero" style="padding: 60px 0 40px; background: var(--bg-color);">
+        <div class="container">
+            <h1 style="font-size: 2.5rem; margin-bottom: 12px; animation: fadeInUp 0.7s ease both;">Latest Tips & Updates</h1>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto; animation: fadeInUp 0.7s ease 0.1s both;">Read our latest articles on how to maximize your savings on mobile recharges and stay updated with telecom news.</p>
+            
+            <!-- Search Bar -->
+            <div class="search-box blog-search" style="margin-top: 32px; animation: fadeInUp 0.7s ease 0.2s both;">
+                <div class="search-icon-wrapper" style="padding: 0 15px; display: flex; align-items: center;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-muted);"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                </div>
+                <input type="text" id="blogSearchInput" placeholder="Search for Jio, Airtel, Wallet, Cashback..." style="width: 100%; border: none; padding: 16px 5px; outline: none; font-family: inherit; font-size: 1rem;">
+                <button class="btn btn-primary" id="blogSearchBtn" style="margin: 4px; padding: 10px 24px; border-radius: var(--radius-md);">Search</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container" style="padding: 60px 20px; min-height: 50vh;">
+        <!-- No Results Msg -->
+        <div id="noResultsMsg" style="display: none; text-align: center; padding: 40px 0; animation: fadeInUp 0.5s ease both;">
+            <div style="font-size: 4rem; margin-bottom: 16px;">🔍</div>
+            <h2 style="font-size: 1.5rem; color: var(--text-main); margin-bottom: 8px;">No results found</h2>
+            <p style="color: var(--text-muted);">Try searching for something else like "Jio" or "Airtel".</p>
+        </div>
+
+        <div class="grid-cards" id="blogCardsGrid">
+            <!-- Blog Post 1 -->
+            <article class="card blog-card" style="overflow: hidden; padding: 0;">
+                <img src="blog_jio.png" alt="How to get maximum cashback on Jio Recharges" style="width: 100%; height: 200px; object-fit: cover; display: block;">
+                <div style="padding: 24px;">
+                    <div style="font-size: 0.8rem; color: var(--primary-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Jio Offers</div>
+                    <h2 style="font-size: 1.2rem; margin-bottom: 12px; line-height: 1.4;">How to get maximum cashback on Jio Recharges in 2026</h2>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px; line-height: 1.6;">We break down the top strategies for utilizing UPI apps and promo codes to save big on your annual Jio plans...</p>
+                    <a href="blog-jio.html" style="color: var(--primary-color); font-weight: 700; font-size: 0.9rem;">Read More →</a>
+                </div>
+            </article>
+
+            <!-- Blog Post 2 -->
+            <article class="card blog-card" style="overflow: hidden; padding: 0;">
+                <img src="blog_airtel_vi.png" alt="Airtel vs Vi: Which unlimited plan is the best?" style="width: 100%; height: 200px; object-fit: cover; display: block;">
+                <div style="padding: 24px;">
+                    <div style="font-size: 0.8rem; color: #EF4444; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Telecom News</div>
+                    <h2 style="font-size: 1.2rem; margin-bottom: 12px; line-height: 1.4;">Airtel vs Vi: Which unlimited plan is truly the best?</h2>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px; line-height: 1.6;">Comparing the latest prepaid plans from Airtel and Vodafone Idea to see which gives you the best value for money...</p>
+                    <a href="blog-airtel-vi.html" style="color: var(--primary-color); font-weight: 700; font-size: 0.9rem;">Read More →</a>
+                </div>
+            </article>
+
+            <!-- Blog Post 3 -->
+            <article class="card blog-card" style="overflow: hidden; padding: 0;">
+                <img src="blog_wallets.png" alt="5 Wallet Apps That Give Guaranteed Rewards on Recharges" style="width: 100%; height: 200px; object-fit: cover; display: block;">
+                <div style="padding: 24px;">
+                    <div style="font-size: 0.8rem; color: var(--accent-color); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px;">Tips & Tricks</div>
+                    <h2 style="font-size: 1.2rem; margin-bottom: 12px; line-height: 1.4;">5 Wallet Apps That Give Guaranteed Rewards on Recharges</h2>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 20px; line-height: 1.6;">Stop recharging from your banking app. Use these 5 secure wallets to get a discount or reward every single time...</p>
+                    <a href="blog-tips.html" style="color: var(--primary-color); font-weight: 700; font-size: 0.9rem;">Read More →</a>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <!-- PREMIUM FOOTER -->
+    <footer class="premium-footer" role="contentinfo" aria-label="Site Footer">
+        <div class="footer-orb footer-orb-1" aria-hidden="true"></div>
+        <div class="footer-orb footer-orb-2" aria-hidden="true"></div>
+        <div class="footer-orb footer-orb-3" aria-hidden="true"></div>
+        <div class="footer-hashtag-strip">
+            <div class="footer-container">
+                <span class="hashtag-main">#SaveOnSmartphoneCoupans</span>
+                <span class="hashtag-separator">•</span>
+                <span class="hashtag-tagline">India's smartest destination for mobile recharge savings</span>
+                <span class="hashtag-separator">•</span>
+                <span class="hashtag-main">#RechargeSmarter</span>
+            </div>
+        </div>
+        <div class="footer-main">
+            <div class="footer-container">
+                <div class="footer-grid">
+                    <div class="footer-brand footer-animate">
+                        <a href="index.html" class="footer-logo-wrap" aria-label="Home">
+                            <div class="footer-logo-icon" aria-hidden="true">📱</div>
+                            <span class="footer-logo-text">smartphoneCoupans</span>
+                        </a>
+                        <p class="footer-tagline">Save more on mobile recharge and bill payments. Your premium destination for the best Jio, Airtel, Vi &amp; BSNL offers in India.</p>
+                        <div class="footer-trust-badges">
+                            <span class="trust-badge"><span>✓</span> 500+ Coupons</span>
+                            <span class="trust-badge"><span>✓</span> 2L+ Users</span>
+                            <span class="trust-badge"><span>✓</span> 100% Free</span>
+                        </div>
+                        <p class="footer-social-label">Follow Us</p>
+                        <div class="footer-social-row" role="list">
+                            <a href="#" class="footer-social-btn fb" aria-label="Facebook" rel="noopener noreferrer"><svg class="s-icon" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                            <a href="#" class="footer-social-btn tw" aria-label="Twitter" rel="noopener noreferrer"><svg class="s-icon" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.253 5.622zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+                            <a href="#" class="footer-social-btn ig" aria-label="Instagram" rel="noopener noreferrer"><svg class="s-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+                            <a href="#" class="footer-social-btn wa" aria-label="WhatsApp" rel="noopener noreferrer"><svg class="s-icon" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+                        </div>
+                    </div>
+                    <div class="footer-links-col footer-animate" role="navigation" aria-label="Quick links">
+                        <h3 class="footer-col-header">Quick Links</h3>
+                        <ul class="footer-nav-list">
+                            <li><a href="blog.html">Blog <span class="link-arrow">→</span></a></li>
+                            <li><a href="offers.html?type=product">Product Deals <span class="link-arrow">→</span></a></li>
+                            <li><a href="offers.html?type=bank">Bank Offers <span class="link-arrow">→</span></a></li>
+                            <li><a href="offers.html?type=festival">Festival Offers <span class="link-arrow">→</span></a></li>
+                            <li><a href="offers.html">All Coupons <span class="link-arrow">→</span></a></li>
+                            <li><a href="index.html">Home <span class="link-arrow">→</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-col footer-animate" role="navigation" aria-label="Company">
+                        <h3 class="footer-col-header">Company</h3>
+                        <ul class="footer-nav-list">
+                            <li><a href="#about">About Us <span class="link-arrow">→</span></a></li>
+                            <li><a href="privacy.html">Privacy Policy <span class="link-arrow">→</span></a></li>
+                            <li><a href="terms.html">Terms of Service <span class="link-arrow">→</span></a></li>
+                            <li><a href="disclaimer.html">Disclaimer <span class="link-arrow">→</span></a></li>
+                            <li><a href="#careers">Careers <span class="link-arrow">→</span></a></li>
+                            <li><a href="#sitemap">Sitemap <span class="link-arrow">→</span></a></li>
+                            <li><a href="#feedback">Feedback <span class="link-arrow">→</span></a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-col footer-col-contact footer-animate">
+                        <h3 class="footer-col-header">Contact Us</h3>
+                        <ul class="footer-contact-list">
+                            <li class="footer-contact-item">
+                                <div class="contact-icon-wrap" aria-hidden="true">✉️</div>
+                                <div class="contact-detail"><strong>Email</strong><a href="mailto:support@smartphonecoupans.com" data-copy-email="support@smartphonecoupans.com">support@smartphonecoupans.com</a></div>
+                            </li>
+                            <li class="footer-contact-item">
+                                <div class="contact-icon-wrap" aria-hidden="true">📞</div>
+                                <div class="contact-detail"><strong>Phone</strong><a href="tel:+918102064727">+91-8102064727</a></div>
+                            </li>
+                            <li class="footer-contact-item">
+                                <div class="contact-icon-wrap" aria-hidden="true">📍</div>
+                                <div class="contact-detail"><strong>Address</strong><span>Smartphonecoupans, Hingona,<br>Rajasthan (Jaipur), India<br>Pin Code – 302001</span></div>
+                            </li>
+                        </ul>
+                        <a href="mailto:support@smartphonecoupans.com" class="footer-contact-btn" id="footerContactBtn">
+                            <span>Contact Us</span><span class="btn-arrow">→</span>
+                        </a>
+                        <button class="footer-theme-toggle" data-theme-toggle style="margin-top:16px;" aria-label="Switch theme" aria-pressed="false">
+                            <span class="theme-icon">☀️</span><span class="theme-label">Light Mode</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-divider" aria-hidden="true"></div>
+        <div class="footer-bottom-bar">
+            <div class="footer-container">
+                <p class="footer-bottom-copy">&copy; <span id="footerYear">2026</span> <strong>smartphoneCoupans</strong>. All rights reserved.</p>
+                <nav class="footer-bottom-links" aria-label="Legal links">
+                    <a href="privacy.html">Privacy</a>
+                    <a href="terms.html">Terms</a>
+                    <a href="disclaimer.html">Disclaimer</a>
+                </nav>
+                <div class="footer-bottom-badge">Made with <span class="heart">❤️</span> in India</div>
+            </div>
+        </div>
+    </footer>
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+    <div class="footer-toast" id="footerToast" role="alert" aria-live="polite">
+        <span class="toast-icon">✅</span><span class="toast-text">Action completed!</span><span class="toast-close" tabindex="0">✕</span>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="footer.js"></script>
+</body>
+</html>
